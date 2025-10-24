@@ -1,0 +1,13 @@
+
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background: linear-gradient(to right, #121213, #a269ad, #2f3131);margin:0;padding:2rem}
+.container{max-width:640px;margin:0 auto;background:var(--card);padding:1.25rem;border-radius:8px;box-shadow:0 6px 18px rgba(245, 244, 244, 0.986)}
+.controls{display:flex;gap:.5rem;align-items:center}
+#taskInput{flex:1;padding:.5rem;border:1px solid #ddd;border-radius:4px}
+#addBtn{padding:.5rem 1rem;background:var(--accent);color:#fff;border:none;border-radius:4px;cursor:pointer}
+#addBtn:active{transform:translateY(1px)}
+.task-list{list-style:none;padding:0;margin-top:1rem}
+.task-item{display:flex;align-items:center;gap:.75rem;padding:.5rem;border-bottom:1px solid #f0f0f0}
+.task-item.completed .text{opacity:.45;text-decoration:line-through}
+.text{flex:1}
+.remove-btn{background:transparent;border:none;color:rgba(248, 249, 250, 0.884);cursor:pointer}
+.small{font-size:.9rem;color:#666}
